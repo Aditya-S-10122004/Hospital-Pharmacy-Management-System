@@ -1,0 +1,318 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Make body a flex container */
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f6f8;
+}
+
+/* Content grows, footer pushed down */
+.page-content {
+  flex: 1;
+}
+
+/* Footer styling */
+.footer {
+  line-height: 30px;
+  background-color: #2c3e50;
+  color: #fff;
+  text-align: center;
+  padding: 16px;
+}
+
+/* Navbar */
+.navbar {
+  line-height: 40px;
+  background-color: #2c3e50;
+  color: #fff;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-right a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 15px;
+}
+
+.nav-right a:hover {
+  text-decoration: underline;
+}
+
+/* Main container */
+/* .container {
+  min-height: calc(100vh - 120px);
+  padding: 40px;
+} */
+
+/* Home page */
+.home {
+  text-align: center;
+  margin-top: 170px;
+}
+
+.home-title {
+  font-size: 32px;
+  margin-bottom: 50px;
+  color: #2c3e50;
+}
+
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #fff;
+  width: 300px;
+  padding: 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #2c3e50;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card h2 {
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Admin Panel */
+.admin {
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: 170px;
+  max-width: 1100px;
+}
+
+.page-title {
+  font-size: 28px;
+  margin-top: 170px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.admin-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.admin-card h2 {
+  margin-bottom: 12px;
+}
+
+.admin-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.admin-card button {
+  padding: 10px 18px;
+  border: none;
+  background-color: #2c3e50;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.admin-card button:hover {
+  background-color: #1f2f3d;
+}
+
+/* Pharmacy Panel */
+.medical {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.medical-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.medical-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.medical-card h2 {
+  margin-bottom: 12px;
+}
+
+.medical-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.medical-card button {
+  padding: 10px 18px;
+  border: none;
+  background-color: #2c3e50;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.medical-card button:hover {
+  background-color: #1f2f3d;
+}
+
+/* Doctor Panel */
+.doctor {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.doctor-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.doctor-card h2 {
+  margin-bottom: 12px;
+}
+
+.doctor-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.doctor-card button {
+  padding: 10px 18px;
+  border: none;
+  background-color: #2c3e50;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.doctor-card button:hover {
+  background-color: #1f2f3d;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #2c3e50;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: #1f2f3d;
+}
+
+.data-table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.data-table th {
+  background-color: #2c3e50;
+  color: #fff;
+}
+
+.form {
+  width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form input,
+.form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.btn.danger {
+  background-color: #c0392b;
+}
+
+.btn.danger:hover {
+  background-color: #a93226;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.status-done {
+  color: green;
+  font-weight: bold;
+}

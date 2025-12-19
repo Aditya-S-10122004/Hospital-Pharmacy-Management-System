@@ -1,0 +1,40 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <h2 class="page-title">Medicines</h2>
+
+  <table class="data-table">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Stock</th>
+      <th>Price</th>
+      <th>Section</th>
+      <th>Action</th>
+    </tr>
+
+    <% medicines.forEach(m => { %>
+    <tr>
+      <td><%= m.medicine_id %></td>
+      <td><%= m.m_name %></td>
+      <td><%= m.stock %></td>
+      <td><%= m.price %></td>
+      <td><%= m.section %></td>
+      <td>
+        <a href="/medical/medicine/edit/<%= m.medicine_id %>" class="btn">
+          Edit
+        </a>
+
+        <form
+          method="POST"
+          action="/medical/medicine/delete/<%= m.medicine_id %>"
+          onsubmit="return confirmDelete('Delete this medicine?')"
+          style="display: inline"
+        >
+          <button class="btn danger">Delete</button>
+        </form>
+      </td>
+    </tr>
+    <% }) %>
+  </table>
+</div>
+<%- include('partials/footer') %>

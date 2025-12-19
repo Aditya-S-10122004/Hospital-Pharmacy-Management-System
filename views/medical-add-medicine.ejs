@@ -1,0 +1,14 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <h2 class="page-title">Add Medicine</h2>
+
+  <form class="form" method="POST" action="/medical/medicine/add">
+    <input type="text" name="m_name" placeholder="Medicine Name" required />
+    <input type="number" name="stock" placeholder="Stock" required />
+    <input type="number" name="price" placeholder="Price" required />
+    <input type="text" name="section" placeholder="Section" required />
+
+    <button type="submit" class="btn">Add Medicine</button>
+  </form>
+</div>
+<%- include('partials/footer') %>

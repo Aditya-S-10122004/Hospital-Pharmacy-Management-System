@@ -1,0 +1,28 @@
+<%- include('partials/header') %>
+
+<div class="page-content">
+  <h2 class="page-title">Add Staff</h2>
+
+  <form class="form" method="POST" action="/admin/staff/add">
+    <input type="text" name="name" placeholder="Name" required />
+    <input type="number" name="age" placeholder="Age" required />
+    <select name="gender" required>
+      <option value="">Select Gender</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+    <input type="text" name="specialty" placeholder="Specialty" required />
+
+    <select name="role" required>
+      <option value="">Select Role</option>
+      <option value="Doctor">Doctor</option>
+      <option value="Admin">Admin</option>
+      <option value="Medical">Medical</option>
+    </select>
+
+    <button type="submit" class="btn">Add Staff</button>
+  </form>
+</div>
+
+<%- include('partials/footer') %>

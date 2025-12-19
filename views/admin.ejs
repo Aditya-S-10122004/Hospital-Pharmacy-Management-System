@@ -1,0 +1,35 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <section class="admin">
+    <h1 class="page-title">Admin Panel</h1>
+
+    <div class="admin-grid">
+      <div class="admin-card">
+        <h2>Staff Management</h2>
+        <p>Add and view doctors, medical staff and admins</p>
+
+        <div class="card-actions">
+          <a href="/admin/staff" class="btn">View Staff</a>
+          <a href="/admin/add-staff" class="btn">Add Staff</a>
+        </div>
+      </div>
+
+      <div class="admin-card">
+        <h2>Patient Management</h2>
+        <p>Register patients and manage admissions</p>
+
+        <div class="card-actions">
+          <a href="/admin/patients" class="btn">View Patients</a>
+          <a href="/admin/add-patient" class="btn">Add Patient</a>
+        </div>
+      </div>
+
+      <div class="admin-card">
+        <h2>Appointments</h2>
+        <p>Assign doctors to patients</p>
+        <a href="/admin/appointments" class="btn">Manage Appointments</a>
+      </div>
+    </div>
+  </section>
+</div>
+<%- include('partials/footer') %>

@@ -1,0 +1,40 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <h2 class="page-title">Staff List</h2>
+
+  <table class="data-table">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Gender</th>
+      <th>Specialty</th>
+      <th>Role</th>
+      <th>Action</th>
+    </tr>
+
+    <% staff.forEach(s => { %>
+    <tr>
+      <td><%= s.staff_id %></td>
+      <td><%= s.name %></td>
+      <td><%= s.age %></td>
+      <td><%= s.gender %></td>
+      <td><%= s.specialty %></td>
+      <td><%= s.role %></td>
+      <td>
+        <a href="/admin/staff/edit/<%= s.staff_id %>" class="btn">Edit</a>
+
+        <form
+          method="POST"
+          action="/admin/staff/delete/<%= s.staff_id %>"
+          onsubmit="return confirmDelete('Delete this staff member?')"
+          style="display: inline"
+        >
+          <button class="btn danger">Delete</button>
+        </form>
+      </td>
+    </tr>
+    <% }) %>
+  </table>
+</div>
+<%- include('partials/footer') %>

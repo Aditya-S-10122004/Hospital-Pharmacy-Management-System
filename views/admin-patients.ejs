@@ -1,0 +1,29 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <h2 class="page-title">Patients</h2>
+
+  <table class="data-table">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Gender</th>
+      <th>Admitted</th>
+      <th>Action</th>
+    </tr>
+
+    <% patients.forEach(p => { %>
+    <tr>
+      <td><%= p.patient_id %></td>
+      <td><%= p.name %></td>
+      <td><%= p.age %></td>
+      <td><%= p.gender %></td>
+      <td><%= p.is_admitted ? 'Yes' : 'No' %></td>
+      <td>
+        <a href="/admin/patient/edit/<%= p.patient_id %>" class="btn">Edit</a>
+      </td>
+    </tr>
+    <% }) %>
+  </table>
+</div>
+<%- include('partials/footer') %>

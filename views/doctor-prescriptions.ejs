@@ -1,0 +1,35 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <h2 class="page-title">My Prescriptions</h2>
+
+  <table class="data-table">
+    <tr>
+      <th>ID</th>
+      <th>Patient</th>
+      <th>Medicine</th>
+      <th>Quantity</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+
+    <% prescriptions.forEach(p => { %>
+    <tr>
+      <td><%= p.pres_id %></td>
+      <td><%= p.patient_name %></td>
+      <td><%= p.medicine_name %></td>
+      <td><%= p.quantity %></td>
+      <td><%= p.status %></td>
+      <td>
+        <form
+          method="POST"
+          action="/doctor/prescription/delete/<%= p.pres_id %>"
+          onsubmit="return confirmDelete('Delete this prescription?')"
+        >
+          <button class="btn danger">Delete</button>
+        </form>
+      </td>
+    </tr>
+    <% }) %>
+  </table>
+</div>
+<%- include('partials/footer') %>

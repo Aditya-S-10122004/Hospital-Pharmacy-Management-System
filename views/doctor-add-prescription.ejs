@@ -1,0 +1,36 @@
+<%- include('partials/header') %>
+
+<div class="page-content">
+  <h2 class="page-title">Create Prescription</h2>
+
+  <form class="form" method="POST" action="/doctor/prescription/add">
+    <select name="patient_id" required>
+      <option value="">Select Patient</option>
+      <% patients.forEach(p => { %>
+      <option value="<%= p.patient_id %>"><%= p.name %></option>
+      <% }) %>
+    </select>
+
+    <select name="medicine_id" required>
+      <option value="">Select Medicine</option>
+      <% medicines.forEach(m => { %>
+      <option value="<%= m.medicine_id %>"><%= m.m_name %></option>
+      <% }) %>
+    </select>
+
+    <input
+      type="number"
+      name="quantity"
+      placeholder="Quantity"
+      min="1"
+      required
+    />
+
+    <!-- doctor_id is implicit -->
+    <input type="hidden" name="doctor_id" value="<%= doctorId %>" />
+
+    <button type="submit" class="btn">Create Prescription</button>
+  </form>
+</div>
+
+<%- include('partials/footer') %>

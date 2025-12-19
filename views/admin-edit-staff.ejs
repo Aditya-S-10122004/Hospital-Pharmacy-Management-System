@@ -1,0 +1,45 @@
+<%- include('partials/header') %>
+<div class="page-content">
+
+<h2 class="page-title">Edit Staff</h2>
+
+<form class="form" method="POST" action="/admin/staff/update/<%= staff.staff_id %>">
+
+  <input 
+    type="text" 
+    name="name" 
+    value="<%= staff.name %>" 
+    required 
+  />
+
+  <input 
+    type="number" 
+    name="age" 
+    value="<%= staff.age %>" 
+    required 
+  />
+
+  <input 
+    type="text" 
+    name="gender" 
+    value="<%= staff.gender %>" 
+    required 
+  />
+
+  <input 
+    type="text" 
+    name="specialty" 
+    value="<%= staff.specialty %>" 
+    required 
+  />
+
+  <select name="role" required>
+    <option value="Doctor" <%= staff.role === 'Doctor' ? 'selected' : '' %>>Doctor</option>
+    <option value="Admin" <%= staff.role === 'Admin' ? 'selected' : '' %>>Admin</option>
+    <option value="Medical" <%= staff.role === 'Medical' ? 'selected' : '' %>>Medical</option>
+  </select>
+
+  <button type="submit" class="btn">Update Staff</button>
+</form>
+</div>
+<%- include('partials/footer') %>

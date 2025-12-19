@@ -1,0 +1,22 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <h2 class="page-title">Appointments</h2>
+
+  <table class="data-table">
+    <tr>
+      <th>ID</th>
+      <th>Patient</th>
+      <th>Doctor</th>
+    </tr>
+
+    <% appointments.forEach(a => { %>
+    <tr>
+      <td><%= a.app_id %></td>
+      <td><%= a.patient_name %></td>
+      <td><%= a.doctor_name %></td>
+    </tr>
+    <% }) %>
+  </table>
+</div>
+
+<%- include('partials/footer') %>

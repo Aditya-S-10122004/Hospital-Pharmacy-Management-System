@@ -1,0 +1,20 @@
+<%- include('partials/header') %>
+
+<div class="page-content">
+  <h2 class="page-title">Select Doctor</h2>
+
+  <form class="form" method="GET" action="/doctor/panel">
+    <select name="doctorId" required>
+      <option value="">Select Doctor</option>
+      <% doctors.forEach(d => { %>
+      <option value="<%= d.staff_id %>">
+        <%= d.name %> — <%= d.specialty %>
+      </option>
+      <% }) %>
+    </select>
+
+    <button type="submit" class="btn">Go to Doctor Panel</button>
+  </form>
+</div>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,37 @@
+<%- include('partials/header') %>
+
+<div class="page-content">
+<h2 class="page-title">Edit Patient</h2>
+
+<form class="form" method="POST" action="/admin/patient/update/<%= patient.patient_id %>">
+
+  <input
+    type="text"
+    name="name"
+    value="<%= patient.name %>"
+    required
+  />
+
+  <input
+    type="number"
+    name="age"
+    value="<%= patient.age %>"
+    required
+  />
+
+  <input
+    type="text"
+    name="gender"
+    value="<%= patient.gender %>"
+    required
+  />
+
+  <select name="is_admitted" required>
+    <option value="true" <%= patient.is_admitted ? 'selected' : '' %>>Admitted</option>
+    <option value="false" <%= !patient.is_admitted ? 'selected' : '' %>>Not Admitted</option>
+  </select>
+
+  <button type="submit" class="btn">Update Patient</button>
+</form>
+</div>
+<%- include('partials/footer') %>

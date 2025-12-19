@@ -1,0 +1,29 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <h2 class="page-title">My Appointments</h2>
+
+  <table class="data-table">
+    <tr>
+      <th>Appointment ID</th>
+      <th>Patient Name</th>
+      <th>Age</th>
+      <th>Gender</th>
+      <th>Action</th>
+    </tr>
+
+    <% appointments.forEach(a => { %>
+    <tr>
+      <td><%= a.app_id %></td>
+      <td><%= a.patient_name %></td>
+      <td><%= a.age %></td>
+      <td><%= a.gender %></td>
+      <td>
+        <form method="POST" action="/admin/appointment/delete/<%= a.app_id %>">
+          <button class="btn danger">Delete</button>
+        </form>
+      </td>
+    </tr>
+    <% }) %>
+  </table>
+</div>
+<%- include('partials/footer') %>

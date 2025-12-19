@@ -1,0 +1,33 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <section class="doctor">
+    <h1 class="page-title">Doctor Panel</h1>
+
+    <div class="doctor-grid">
+      <div class="doctor-card">
+        <h2>My Appointments</h2>
+        <p>View assigned patients</p>
+        <a href="/doctor/appointments/<%= doctorId %>" class="btn">
+          View Appointments
+        </a>
+      </div>
+
+      <div class="doctor-card">
+        <h2>Create Prescription</h2>
+        <p>Prescribe medicines to patients</p>
+        <a href="/doctor/add-prescription?doctorId=<%= doctorId %>" class="btn">
+          New Prescription
+        </a>
+      </div>
+
+      <div class="doctor-card">
+        <h2>Prescription History</h2>
+        <p>View previous prescriptions</p>
+        <a href="/doctor/prescriptions/<%= doctorId %>" class="btn">
+          View History
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+<%- include('partials/footer') %>

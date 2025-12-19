@@ -1,0 +1,19 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <h2 class="page-title">Low Stock Medicines</h2>
+
+  <table class="data-table">
+    <tr>
+      <th>Name</th>
+      <th>Stock</th>
+    </tr>
+
+    <% medicines.forEach(m => { %>
+    <tr>
+      <td><%= m.m_name %></td>
+      <td><%= m.stock %></td>
+    </tr>
+    <% }) %>
+  </table>
+</div>
+<%- include('partials/footer') %>

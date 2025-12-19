@@ -1,0 +1,31 @@
+<%- include('partials/header') %>
+<div class="page-content">
+  <section class="medical">
+    <h1 class="page-title">Pharmacy Panel</h1>
+
+    <div class="medical-grid">
+      <div class="medical-card">
+        <h2>Medicine Inventory</h2>
+        <p>View, add and update medicines</p>
+
+        <div class="card-actions">
+          <a href="/medical/medicines" class="btn">View Medicines</a>
+          <a href="/medical/add-medicine" class="btn">Add Medicine</a>
+        </div>
+      </div>
+
+      <div class="medical-card">
+        <h2>Prescriptions</h2>
+        <p>Process and update prescription status</p>
+        <a href="/medical/prescriptions" class="btn">View Prescriptions</a>
+      </div>
+
+      <div class="medical-card">
+        <h2>Low Stock Alert</h2>
+        <p>Check medicines with low stock</p>
+        <a href="/medical/low-stock" class="btn">Check Stock</a>
+      </div>
+    </div>
+  </section>
+</div>
+<%- include('partials/footer') %>

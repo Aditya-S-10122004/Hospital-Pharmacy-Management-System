@@ -1,0 +1,28 @@
+<%- include('partials/header') %>
+
+<div class="page-content">
+  <h2 class="page-title">Edit Medicine</h2>
+
+  <form
+    class="form"
+    method="POST"
+    action="/medical/medicine/update/<%= medicine.medicine_id %>"
+  >
+    <input type="text" name="m_name" value="<%= medicine.m_name %>" required />
+
+    <input type="number" name="stock" value="<%= medicine.stock %>" required />
+
+    <input type="number" name="price" value="<%= medicine.price %>" required />
+
+    <input
+      type="text"
+      name="section"
+      value="<%= medicine.section %>"
+      required
+    />
+
+    <button type="submit" class="btn">Update Medicine</button>
+  </form>
+</div>
+
+<%- include('partials/footer') %>
